@@ -1,0 +1,7 @@
+# Project Nexus (HR Copilot) — Proof-of-Concept dependencies
+# Install with:  pip install -r requirements.txt
+flask>=3.0
+
+# Production WSGI server used when deployed to the cloud (Render/Railway/etc.).
+# Not needed for local `python app.py`, but harmless to install on Windows.
+gunicorn>=21.2

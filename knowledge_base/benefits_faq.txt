@@ -1,0 +1,56 @@
+NEXUS CORP — BENEFITS FAQ (2026)
+Document ID: HR-BENEFITS-FAQ-2026
+Owner: People Operations & Total Rewards
+
+============================================================
+Q1: WHAT DENTAL PLAN DOES NEXUS OFFER?
+============================================================
+Nexus Corp offers dental coverage through Delta Dental.
+  Plan: Delta Dental PPO — Nexus Corporate
+  Group Number: 99X-82
+  Member Services: 1-800-555-0182
+
+Preventive care (cleanings, exams, X-rays) is covered at 100% with no deductible.
+Basic procedures are covered at 80% and major procedures at 50%, subject to the
+annual maximum. Quote Group #99X-82 when calling Delta Dental or visiting an
+in-network provider. Digital ID cards are available in the Benefits Portal.
+
+============================================================
+Q2: HOW DO I SUBMIT AN EXPENSE REPORT?
+============================================================
+All expense reports — including the $500 Home Office Equipment Allowance — are
+submitted through the Nexus Expense Portal.
+
+  Expense Portal: https://portal.nexuscorp.example/expenses
+
+Steps to submit:
+  1. Log in to the Expense Portal with your Nexus SSO credentials.
+  2. Click "New Report" and select the expense category (e.g., Home Office).
+  3. Upload itemized receipts (PDF, PNG, or JPG).
+  4. Enter the amount and a short business justification.
+  5. Submit for manager approval.
+
+Approved reimbursements are paid on the next scheduled payroll run. Most reports
+are approved within 3 business days. Submit within 60 days of purchase.
+
+============================================================
+Q3: WHAT HEALTH INSURANCE IS AVAILABLE?
+============================================================
+Nexus offers two medical plans through BlueShield: a PPO plan and a
+High-Deductible Health Plan (HDHP) with a company-funded HSA contribution of
+$1,000/year for individuals and $2,000/year for families.
+
+============================================================
+Q4: DOES NEXUS OFFER A 401(k) MATCH?
+============================================================
+Yes. Nexus matches 100% of employee contributions up to 4% of eligible salary,
+with immediate vesting. Enroll or adjust contributions in the Benefits Portal.
+
+============================================================
+Q5: IS THERE A WELLNESS OR LEARNING STIPEND?
+============================================================
+Employees receive an annual $600 Wellness & Learning stipend, reimbursed via the
+same Expense Portal above under the "Wellness/Learning" category.
+
+============================================================
+Need more help? Ask the Project Nexus HR Copilot in Microsoft Teams.

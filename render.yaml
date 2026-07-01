@@ -1,0 +1,13 @@
+# Render Blueprint for Project Nexus (HR Copilot)
+# Lets you deploy in one click via https://render.com  ->  New  ->  Blueprint.
+# Render reads this file automatically when you connect the repo.
+services:
+  - type: web
+    name: project-nexus-hr-copilot
+    runtime: python
+    plan: free
+    buildCommand: pip install -r requirements.txt
+    startCommand: gunicorn app:app --bind 0.0.0.0:$PORT --workers 2 --timeout 60
+    envVars:
+      - key: PYTHON_VERSION
+        value: "3.12.10"
